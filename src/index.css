@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap');
+@import "tailwindcss";
+
+:root {
+  --brand-gold: #c9a96e;
+  --brand-bronze: #a07845;
+  --brand-dark: #1a1410;
+  --brand-cream: #faf5ee;
+  --brand-warm: #f0e6d3;
+}
+
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: 'Inter', sans-serif; background: var(--brand-dark); color: #fff; -webkit-font-smoothing: antialiased; }
+h1, h2, h3, h4 { font-family: 'Playfair Display', serif; }
+
+.glass-card { background: rgba(255,255,255,0.05); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid rgba(201,169,110,0.2); border-radius: 20px; }
+.gold-gradient { background: linear-gradient(135deg,#c9a96e 0%,#e8c98a 50%,#a07845 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+
+@keyframes fadeUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+.reveal { animation: fadeUp 0.7s ease forwards; }
+
+.tap-to-call { position: fixed; bottom: 0; left: 0; right: 0; z-index: 9999; background: linear-gradient(135deg,#c9a96e,#a07845); color: #1a1410; font-weight: 700; text-align: center; padding: 16px 20px; font-size: 1rem; letter-spacing: 0.02em; box-shadow: 0 -4px 24px rgba(201,169,110,0.4); touch-action: manipulation; cursor: pointer; text-decoration: none; display: flex; align-items: center; justify-content: center; gap: 8px; font-family: 'Inter', sans-serif; }
+@media (min-width: 768px) { .tap-to-call { display: none; } }
